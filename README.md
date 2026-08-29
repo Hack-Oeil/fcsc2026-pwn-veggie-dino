@@ -1,4 +1,4 @@
-# FCSC 2025 Veggie Dino
+# FCSC 2026 Veggie Dino
 
 Vous trouvez un jeu sur une vieille calculette TI-83+ dans votre grenier. Apparemment, il est infinissable, est-ce que vous pourrez réussir là où vos parents ont échoué ?
 
